@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>micro-app ShadowRoot.append 最小复现</title>
+  </head>
+  <body>
+    <main>
+      <h1>ShadowRoot.append 最小复现</h1>
+      <p>
+        静态子应用挂载并启动沙箱后，点击按钮调用
+        <code>ShadowRoot.append()</code>。
+      </p>
+      <button id="reproduce" type="button" disabled>等待子应用挂载</button>
+      <p id="status" role="status">正在启动 micro-app 沙箱…</p>
+      <div id="shadow-host"></div>
+      <micro-app id="child-app" name="reproduction-child" url="/child/index.html"></micro-app>
+    </main>
+    <script type="module" src="/src.js"></script>
+  </body>
+</html>

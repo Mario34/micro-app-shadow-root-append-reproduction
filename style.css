@@ -1,0 +1,35 @@
+:root {
+  color: #1f2937;
+  font-family: system-ui, sans-serif;
+  background: #f8fafc;
+}
+
+main {
+  max-width: 720px;
+  margin: 64px auto;
+  padding: 32px;
+  border: 1px solid #dbe3ee;
+  border-radius: 12px;
+  background: white;
+}
+
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: #2563eb;
+  cursor: pointer;
+}
+
+#status[data-state='error'] {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+micro-app {
+  display: block;
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px dashed #94a3b8;
+}
